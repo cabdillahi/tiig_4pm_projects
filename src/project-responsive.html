@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<!-- container -->
+<body class="w-full h-screen font-poppins ">
+  <!-- hero section -->
+  <div class="w-full h-[88vh] bg-[url(https://images.pexels.com/photos/1714208/pexels-photo-1714208.jpeg)] bg-cover relative ">
+      <!-- overlay  -->
+     <!-- <div class="absolute bg-black/60 inset-0 z-10 "></div> -->
+    <!-- container header -->
+     <div class="w-full  flex  justify-center ">
+        <!-- header  -->
+         <header class="flex gap-3 bg-black/30 mt-3 rounded-full h-16 backdrop-blur-md items-center justify-center  w-[300px] md:w-[500px] lg:[500px] ">
+            <!-- logo -->
+             <div>
+               <h1 class="font-bold text-2xl text-white"> Logo</h1>
+             </div>
+             <!-- menus -->
+              <div>
+                <ul class="hidden gap-4 md:flex  ">
+                    <li class="font-semibold text-white ">Home</li>
+                    <li class="font-semibold text-white ">About</li>
+                    <li class="font-semibold text-white ">Help</li>
+                    <li class="font-semibold text-white ">Contact</li>
+                </ul>
+              </div>
+              <!-- actions button -->
+               <div class="flex">
+                <button class="px-2 py-2 hidden md:block lg:block text-white transition-all duration-300 rounded-lg cursor-pointer bg-blue-500 hover:scale-105">Sign In</button>
+                <span class="block md:hidden lg:hidden"><i class="fa-solid fa-bars text-white "></i></span>
+               </div>
+         </header>
+     </div>
+     <!-- content section with hero -->
+      <div class="flex gap-10 items-center mt-4 w-full  px-4 flex-col md:flex-row lg:flex-row ">
+       <!-- content div -->
+        <div class="text-white flex flex-col gap-3 items-center w-full">
+             <h1 class="text-4xl font-bold "> Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, est. </h1>
+        <p class="text-white/50 items-center"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor distinctio consequuntur pariatur! Totam ipsa consequatur, ratione qui maiores, laudantium culpa sint laborum libero dolore vero, tenetur possimus ullam in optio? Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, necessitatibus earum! Tempora rem distinctio voluptatum quidem fuga commodi facere ab. </p>
+       <div>
+          <button class="px-2 py-2 text-white transition-all duration-300 rounded-lg cursor-pointer bg-blue-500 hover:scale-105">Get Started</button>
+          <button class="px-2 py-2 text-white transition-all duration-300 rounded-lg cursor-pointer bg-blue-500 hover:scale-105">Contact Us</button>
+       </div>
+        </div>
+        <img class="w-[600px] hidden lg:block xl:block rounded-lg" src="https://images.pexels.com/photos/4678283/pexels-photo-4678283.jpeg" alt="">
+      </div>
+  </div>
+
+  <!-- my blogs -->
+
+  <div class="w-full  flex flex-col py-5 justify-center  items-center px-4 mt-[1rem]">
+   <div>
+     <h1 class="font-bold text-3xl text-blue-600"> My Blogs </h1>
+   </div>
+
+   <!-- cards blog -->
+    <div class="w-full grid md:grid-cols-2 lg:grid-cols-3  gap-3  ">
+      <!-- card one -->
+       <div class=" w-full flex rounded-lg flex-col  shadow-2xl ">
+        <img class="w-full p-4 rounded-[30px] " src="https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg" alt="">
+        <div class="p-4">
+          <h1 class="font-bold text-2xl text-blue-500"> Cyber Security </h1>
+        <h2 class=" text-[#b6b3b3af]  "> author: Ali Jama' </h2>
+        <p class="text-[#323131af]"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. In, sapiente. Lorem ipsum dolor sit amet. </p>
+        <p class="text-blue-300"> created At: 02-07-2025 </p>
+        <button class="px-8 py-3 rounded-lg bg-blue-400 text-white mt-2 cursor-pointer">View</button>
+        </div>
+       </div>
+       <!-- card two -->
+        <div class="w-[100%] flex rounded-lg flex-col shadow-2xl ">
+        <img class="w-full p-4 rounded-[30px] " src="https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg" alt="">
+        <div class="p-4">
+          <h1 class="font-bold text-2xl text-blue-500"> Technology </h1>
+        <h2 class=" text-[#b6b3b3af]  "> author: Halimo Ali  </h2>
+        <p class="text-[#323131af]"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. In, sapiente. Lorem ipsum dolor sit amet. </p>
+        <p class="text-blue-300"> created At: 02-07-2025 </p>
+        <button class="px-8 py-3 rounded-lg bg-blue-400 text-white mt-2 cursor-pointer">View</button>
+        </div>
+       </div>
+       <!-- card three -->
+          <div class="w-[100%] flex rounded-lg flex-col shadow-2xl ">
+        <img class="w-full p-4 rounded-[30px] " src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg" alt="">
+        <div class="p-4">
+          <h1 class="font-bold text-2xl text-blue-500"> AI & Works </h1>
+        <h2 class=" text-[#b6b3b3af]  "> author: Halimo Ali  </h2>
+        <p class="text-[#323131af]"> Lorem, ipsum dolor sit amet consectetur adipisicing elit. In, sapiente. Lorem ipsum dolor sit amet. </p>
+        <p class="text-blue-300"> created At: 02-07-2025 </p>
+        <button class="px-8 py-3 rounded-lg bg-blue-400 text-white mt-2 cursor-pointer">View</button>
+        </div>
+       </div>
+       <!-- card four -->
+    </div>
+
+  </div>
+
+</body>
+</html>
